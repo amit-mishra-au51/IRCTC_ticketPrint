@@ -1,0 +1,6 @@
+PNRno,DeparturePlace,ArrivalPlace,DepartureDate,ArrivalDate,BerthNo,TrainNo
+124689,Delhi,Bhopal,15-12-2018,15-12-2018,"S10,34",12639
+547298,Delhi,Bangalore,16-12-2018,21-06-2017,"S7,56",79216
+123978,Tatanagar,Mumbai,17-12-2018,26-05-2018,"B2,23",44154
+993423,Indore,Bangalore,18-12-2018,07-06-2018,"S6,44",84832
+686655,Chennai,Pune,19-12-2018,27-04-2018,"B1,41",72100
